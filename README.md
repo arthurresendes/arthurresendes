@@ -120,14 +120,6 @@ Tenho interesse especial em desenvolvimento back-end, APIs REST, integração en
 
 ---
 
-## 📈 Minhas Contribuições
-
-<p style="text-align: left; box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.5); padding: 10px; border-radius: 10px; background: rgba(20,20,40,0.2);">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=arthurresendes&theme=tokyo-night" alt="Gráfico de atividades" style="border-radius: 10px; margin: 10px;" />
-</p>
-
----
-
 ## ✨ Obrigado por visitar meu perfil!
 
 Explore meus repositórios e acompanhe meus projetos e aprendizados. Fique à vontade para se conectar comigo pelo LinkedIn!
